@@ -24,3 +24,73 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.weather_app{
+  /* height: 100vh; */
+  background-image: url('/main_img.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.forecast-scroll {
+  scrollbar-width: none;
+}
+
+.forecast-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/*aqi-page8*/
+.aqi-page {
+  min-height: 100vh;
+  background: linear-gradient(
+    180deg,
+    #b9e3ff 0%,
+    #eaf7ff 45%,
+    #dcefff 100%
+  );
+}
+
+.aqi-hero {
+  position: relative;
+  isolation: isolate;
+  background-image:
+    linear-gradient(168deg, #05007885, #003bb40d),
+    url('/aqi-hero.png');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Bottom fade: image blends into the page background */
+/* .aqi-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 90px;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    #b9e3ff 100%
+  );
+} */
+
+/* .hero-container {
+  width: 100%;
+  max-width: 1200px;  
+  margin-inline: auto;
+  padding-inline: 24px;
+  box-sizing: border-box;
+} */
